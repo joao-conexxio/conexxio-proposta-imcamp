@@ -1,0 +1,4 @@
+# Esta é uma proposta de site, não o site do Instituto Imcamp no ar.
+# Ela não pode ser indexada nem competir com imcamp.com.br nos buscadores.
+User-agent: *
+Disallow: /
